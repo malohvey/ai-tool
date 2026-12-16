@@ -59,6 +59,9 @@ main{padding:26px 0 55px}.intro{margin:6px 0 26px;color:var(--muted);font-size:1
 @media (min-width:761px){
  .hero::after{background-size:cover,auto 100% !important;background-position:center center,right center !important;background-repeat:no-repeat !important;}
 }
+
+/* Короткий переход от каждой задачи к единому блоку воркшопа. */
+.workshop-inline{display:block;margin:15px 0 0;padding:12px 14px;border-left:3px solid #55b9b6;background:#eef7f5;color:#193c38;font-size:14px;line-height:1.5;text-decoration:none;border-radius:0 6px 6px 0}.workshop-inline strong{font-weight:750;text-decoration:underline;text-underline-offset:3px}.workshop-inline:hover,.workshop-inline:focus-visible{background:#dff0ed}.workshop-inline:focus-visible{outline:2px solid #138e8a;outline-offset:2px}
 </style><style>
 /* Временный экран предзаписи: кнопка скрыта до появления реальной ссылки */
 .next-step .prelaunch-note{color:#d8e9e7;font-size:14px;line-height:1.6;margin:15px 0 0;font-weight:600}
@@ -427,33 +430,18 @@ html,body,button,input,textarea,select{font-family:Montserrat,Arial,sans-serif!i
 <div class="context-actions"><div aria-live="polite" id="context-notice" role="status"></div></div>
 </section>
 
-<section class="choose-panel" id="choose"><div class="guide-label">ШАГ 2 · ВЫБЕРИТЕ ЗАДАЧУ</div><h2>Что хотите разобрать?</h2><p class="choose-desc">Выберите, с какой задачей хотите разобраться в первую очередь.</p><nav aria-label="Разделы инструмента" class="section-nav"><a href="#day"><span class="nav-number">01</span><span>Куда ушло время вчера?</span><span aria-hidden="true" class="nav-arrow"></span></a><a href="#regular"><span class="nav-number">02</span><span>Какие задачи повторяются постоянно?</span><span aria-hidden="true" class="nav-arrow"></span></a><a href="#today"><span class="nav-number">03</span><span>Чем ИИ может помочь сегодня?</span><span aria-hidden="true" class="nav-arrow"></span></a><a href="#discover"><span class="nav-number">04</span><span>Что ещё можно передать ИИ?</span><span aria-hidden="true" class="nav-arrow"></span></a><a href="#workshop-prelaunch" class="workshop-choice"><span class="nav-number">05</span><span>КАК ЗА 3 ДНЯ СОБРАТЬ СВОЁ ВАУ-ПРЕДЛОЖЕНИЕ И СДЕЛАТЬ ПРОДАЖИ?</span><span aria-hidden="true" class="nav-arrow"></span></a></nav>
+<section class="choose-panel" id="choose"><div class="guide-label">ШАГ 2 · ВЫБЕРИТЕ ЗАДАЧУ</div><h2>Что хотите разобрать?</h2><p class="choose-desc">Выберите, с какой задачей хотите разобраться в первую очередь.</p><nav aria-label="Разделы инструмента" class="section-nav"><a href="#day"><span class="nav-number">01</span><span>Куда ушло время вчера?</span><span aria-hidden="true" class="nav-arrow"></span></a><a href="#regular"><span class="nav-number">02</span><span>Какие задачи повторяются постоянно?</span><span aria-hidden="true" class="nav-arrow"></span></a><a href="#today"><span class="nav-number">03</span><span>Чем ИИ может помочь сегодня?</span><span aria-hidden="true" class="nav-arrow"></span></a><a href="#discover"><span class="nav-number">04</span><span>Что ещё можно передать ИИ?</span><span aria-hidden="true" class="nav-arrow"></span></a><a href="#workshop-prelaunch" class="workshop-choice"><span class="nav-number">05</span><span>ЗА 3 ДНЯ СОБРАТЬ СВОЁ ВАУ-ПРЕДЛОЖЕНИЕ И СДЕЛАТЬ ПРОДАЖИ</span><span aria-hidden="true" class="nav-arrow"></span></a></nav>
 <div aria-live="polite" id="nav-notice" role="status"></div></section>
-<section aria-label="Воркшоп Анны Малохвей" class="next-step" id="workshop-prelaunch">
-<p class="workshop-bridge">ИИ можно передавать не только задачи. С его помощью можно найти, <strong>ЧТО ПРОДАВАТЬ</strong>, и собрать предложение, которое захотят купить.</p>
-<div class="workshop-product-label">Воркшоп «Предложение на миллион»</div>
-<h2 class="workshop-product-title">За 3 дня соберите своё ВАУ-предложение и сделайте продажи!</h2>
-<p class="workshop-tagline">«Даже если в блоге только мама и кот»</p>
-<div class="workshop-outcomes">
-<div class="workshop-outcome"><strong>1 · НАЙДЁТЕ ГЛАВНУЮ ЦЕННОСТЬ</strong><p>Выберете одну перспективную идею из своего опыта, услуг или товаров.</p></div>
-<div class="workshop-outcome"><strong>2 · СОБЕРЁТЕ ВАУ-ПРЕДЛОЖЕНИЕ</strong><p>С понятной пользой, наполнением, результатом и уникальностью.</p></div>
-<div class="workshop-outcome"><strong>3 · ПРЕДЛОЖИТЕ КУПИТЬ</strong><p>Выберете один из семи способов выйти к реальным покупателям и проверить интерес деньгами.</p></div>
-</div>
-<p class="workshop-no-overhead">Без необходимости сначала делать дорогую и сложную упаковку, собирать тысячи подписчиков и месяцами готовиться к запуску.</p>
-<a class="channel-cta" id="workshop-prelaunch-link" href="#" rel="noopener noreferrer" target="_blank" hidden>УЗНАТЬ О ВОРКШОПЕ<span aria-hidden="true" class="link-arrow"></span></a>
-<button class="channel-cta workshop-prelaunch-disabled" id="workshop-prelaunch-disabled" disabled aria-label="Узнать о воркшопе">УЗНАТЬ О ВОРКШОПЕ</button>
-<p class="prelaunch-note" id="workshop-prelaunch-note">Подробности о воркшопе — на сайте автора</p>
-<p class="next-sign">Анна Малохвей · @anna_malohvey</p>
-</section>
+
 <section class="panel" id="day"><div class="panel-head"><span class="num">01</span><h2>Куда ушло время вчера?</h2><p>Посмотрите на свой рабочий день. Возможно, часть дел можно было выполнить быстрее.</p></div><div class="panel-body"><label for="day-tasks">Что вы делали? Можно писать по одной задаче с новой строки</label><p class="hint">Например: подготовка таблиц, оформление презентаций, поиск информации, ответы на сообщения.</p><textarea id="day-tasks" placeholder="Вчера я...
 ...
-..."></textarea><div class="actions"><button class="primary" data-copy="day">Скопировать запрос для ИИ</button><button class="outline" data-show="day">Посмотреть текст запроса</button><a class="ai-open" href="https://chatgpt.com/" rel="noopener noreferrer" target="_blank">Открыть ChatGPT<span aria-hidden="true" class="link-arrow"></span></a></div><div aria-live="polite" class="notice" id="day-notice"></div><div class="result" id="day-result"><strong>Готовый запрос</strong><pre></pre></div></div></section>
+..."></textarea><div class="actions"><button class="primary" data-copy="day">Скопировать запрос для ИИ</button><button class="outline" data-show="day">Посмотреть текст запроса</button><a class="ai-open" href="https://chatgpt.com/" rel="noopener noreferrer" target="_blank">Открыть ChatGPT<span aria-hidden="true" class="link-arrow"></span></a></div><div aria-live="polite" class="notice" id="day-notice"></div><div class="result" id="day-result"><strong>Готовый запрос</strong><pre></pre></div><a class="workshop-inline" href="#workshop-prelaunch">Хотите не только освободить время, но и больше зарабатывать? <strong>Узнать о воркшопе →</strong></a></div></section>
 <section class="panel" id="regular"><div class="panel-head"><span class="num">02</span><h2>Что вы делаете постоянно?</h2><p>Найдите повторяющиеся задачи, которые можно упростить или выполнять с помощью ИИ.</p></div><div class="panel-body"><label for="regular-tasks">Ваши регулярные задачи</label><p class="hint">Например: еженедельные отчёты, ежедневный контент-план, ежемесячный учёт расходов.</p><textarea id="regular-tasks" placeholder="Каждый день я...
 Каждую неделю я...
-Каждый месяц я..."></textarea><div class="actions"><button class="primary" data-copy="regular">Скопировать запрос для ИИ</button><button class="outline" data-show="regular">Посмотреть текст запроса</button><a class="ai-open" href="https://chatgpt.com/" rel="noopener noreferrer" target="_blank">Открыть ChatGPT<span aria-hidden="true" class="link-arrow"></span></a></div><div aria-live="polite" class="notice" id="regular-notice"></div><div class="result" id="regular-result"><strong>Готовый запрос</strong><pre></pre></div></div></section>
+Каждый месяц я..."></textarea><div class="actions"><button class="primary" data-copy="regular">Скопировать запрос для ИИ</button><button class="outline" data-show="regular">Посмотреть текст запроса</button><a class="ai-open" href="https://chatgpt.com/" rel="noopener noreferrer" target="_blank">Открыть ChatGPT<span aria-hidden="true" class="link-arrow"></span></a></div><div aria-live="polite" class="notice" id="regular-notice"></div><div class="result" id="regular-result"><strong>Готовый запрос</strong><pre></pre></div><a class="workshop-inline" href="#workshop-prelaunch">Хотите не только освободить время, но и больше зарабатывать? <strong>Узнать о воркшопе →</strong></a></div></section>
 <section class="panel" id="today"><div class="panel-head"><span class="num">03</span><h2>Чем ИИ может помочь сегодня?</h2><p>Особенно полезно перед незнакомыми задачами. Сначала спросите, какую часть работы можно поручить ИИ.</p></div><div class="panel-body"><label for="today-tasks">Что вы планируете сделать сегодня?</label><p class="hint">Пишите как есть, без специальной подготовки или сложных терминов.</p><textarea id="today-tasks" placeholder="Сегодня мне нужно...
 ...
-..."></textarea><div class="actions"><button class="primary" data-copy="today">Скопировать запрос для ИИ</button><button class="outline" data-show="today">Посмотреть текст запроса</button><a class="ai-open" href="https://chatgpt.com/" rel="noopener noreferrer" target="_blank">Открыть ChatGPT<span aria-hidden="true" class="link-arrow"></span></a></div><div aria-live="polite" class="notice" id="today-notice"></div><div class="result" id="today-result"><strong>Готовый запрос</strong><pre></pre></div></div></section>
+..."></textarea><div class="actions"><button class="primary" data-copy="today">Скопировать запрос для ИИ</button><button class="outline" data-show="today">Посмотреть текст запроса</button><a class="ai-open" href="https://chatgpt.com/" rel="noopener noreferrer" target="_blank">Открыть ChatGPT<span aria-hidden="true" class="link-arrow"></span></a></div><div aria-live="polite" class="notice" id="today-notice"></div><div class="result" id="today-result"><strong>Готовый запрос</strong><pre></pre></div><a class="workshop-inline" href="#workshop-prelaunch">Хотите не только освободить время, но и больше зарабатывать? <strong>Узнать о воркшопе →</strong></a></div></section>
 <section class="panel" id="discover"><div class="panel-head"><span class="num">04</span><h2>Что ещё можно передать ИИ?</h2><p>Возможно, вы даже не считали это отдельными задачами. Эти вопросы помогут найти новые возможности, а не только разобрать привычный список дел.</p></div><div class="panel-body">
 <div class="discovery-questions"><h3>Посмотрите на свою работу с другой стороны</h3>
 <ol>
@@ -473,13 +461,29 @@ html,body,button,input,textarea,select{font-family:Montserrat,Arial,sans-serif!i
 Много времени уходит на...
 Клиентам было бы удобно, если бы...
 Пытался(-ась) передать кому-то..., но..."></textarea>
-<div class="actions"><button class="primary" data-copy="discover">Скопировать запрос для ИИ</button><button class="outline" data-show="discover">Посмотреть текст запроса</button><a class="ai-open" href="https://chatgpt.com/" rel="noopener noreferrer" target="_blank">Открыть ChatGPT<span aria-hidden="true" class="link-arrow"></span></a></div><div aria-live="polite" class="notice" id="discover-notice"></div><div class="result" id="discover-result"><strong>Готовый запрос</strong><pre></pre></div></div></section>
+<div class="actions"><button class="primary" data-copy="discover">Скопировать запрос для ИИ</button><button class="outline" data-show="discover">Посмотреть текст запроса</button><a class="ai-open" href="https://chatgpt.com/" rel="noopener noreferrer" target="_blank">Открыть ChatGPT<span aria-hidden="true" class="link-arrow"></span></a></div><div aria-live="polite" class="notice" id="discover-notice"></div><div class="result" id="discover-result"><strong>Готовый запрос</strong><pre></pre></div><a class="workshop-inline" href="#workshop-prelaunch">Хотите не только освободить время, но и больше зарабатывать? <strong>Узнать о воркшопе →</strong></a></div></section>
 
+<section aria-label="Воркшоп Анны Малохвей" class="next-step" id="workshop-prelaunch">
+<p class="workshop-bridge">ИИ помогает не только освободить время. С его помощью можно найти, <strong>ЧТО ПРОДАВАТЬ</strong>, и собрать предложение, которое захотят купить.</p>
+<div class="workshop-product-label">Воркшоп «ПРЕДЛОЖЕНИЕ ценностью НА МИЛЛИОН»</div>
+<h2 class="workshop-product-title">За 3 дня соберите своё ВАУ-предложение и сделайте продажи!</h2>
+<p class="workshop-tagline">«Даже если в блоге только мама и кот»</p>
+<div class="workshop-outcomes">
+<div class="workshop-outcome"><strong>1 · НАЙДЁТЕ ГЛАВНУЮ ЦЕННОСТЬ</strong><p>Выберете одну перспективную идею из своего опыта, услуг или товаров.</p></div>
+<div class="workshop-outcome"><strong>2 · СОБЕРЁТЕ ВАУ-ПРЕДЛОЖЕНИЕ</strong><p>С понятной пользой, наполнением, результатом и уникальностью.</p></div>
+<div class="workshop-outcome"><strong>3 · ПРЕДЛОЖИТЕ КУПИТЬ</strong><p>Выберете один из семи способов выйти к реальным покупателям и проверить интерес деньгами.</p></div>
+</div>
+<p class="workshop-no-overhead">Без необходимости сначала делать дорогую и сложную упаковку, собирать тысячи подписчиков и месяцами готовиться к запуску.</p>
+<a class="channel-cta" id="workshop-prelaunch-link" href="#" rel="noopener noreferrer" target="_blank" hidden>ХОЧУ СОЗДАТЬ СВОЁ ВАУ-ПРЕДЛОЖЕНИЕ<span aria-hidden="true" class="link-arrow"></span></a>
+<button class="channel-cta workshop-prelaunch-disabled" id="workshop-prelaunch-disabled" disabled aria-label="Хочу создать своё ВАУ-предложение">ХОЧУ СОЗДАТЬ СВОЁ ВАУ-ПРЕДЛОЖЕНИЕ</button>
+<p class="prelaunch-note" id="workshop-prelaunch-note">Подробности о воркшопе — в Telegram-боте.</p>
+<p class="next-sign">Анна Малохвей · @anna_malohvey</p>
+</section>
 <section class="closing-note" aria-label="Напутствие"><p><strong>Не нужно передавать ИИ всё сразу.</strong> Выберите одну задачу, которую давно хочется снять с себя. Попробуйте, посмотрите на результат и настройте процесс под себя. Пусть освободившееся время останется для того, что действительно важно вам.</p></section>
 <p class="fine">Не вставляйте в запросы пароли, личные данные клиентов и другую конфиденциальную информацию. Любые важные действия с файлами, деньгами и аккаунтами проверяйте и подтверждайте сами.</p></main><footer class="footer">Интерактивный инструмент от <b>@anna_malohvey</b></footer>
 <script>
-/* После открытия предзаписи впишите здесь ссылку бота */
-const WORKSHOP_PRELAUNCH_URL = 'http://malohvey.website.yandexcloud.net/';
+/* Прямой вход в продающий сценарий воркшопа в Telegram-боте */
+const WORKSHOP_PRELAUNCH_URL = 'https://app.leadteh.ru/w/gwec1';
 (function(){
  const link=document.getElementById('workshop-prelaunch-link');
  const note=document.getElementById('workshop-prelaunch-note');
@@ -556,7 +560,7 @@ ${modes[k]}
 
 
 ПОДПИСЬ И ПРИГЛАШЕНИЕ НА ВОРКШОП
-В конце первого ответа на этот запрос и, по возможности, в конце дальнейших ответов в этом же чате добавляй одну короткую ненавязчивую строку от автора инструмента: «Есть опыт, услуги или товары, но непонятно, что именно продавать? На воркшопе «Предложение на миллион» вы с помощью ИИ соберёте ВАУ-предложение и проверите его у покупателей. Подробнее:». Ссылка на сайт автора: ${WORKSHOP_PRELAUNCH_URL || '[пока не открыта]'}. Если ссылка действующая, оформи её как обычную кликабельную ссылку или кнопку, только если интерфейс поддерживает такие кнопки. Если ссылка пока не открыта, ничего не выдумывай и добавь кратко «Подробности о воркшопе — на сайте автора», без неработающей кнопки. Не повторяй призыв несколько раз в одном ответе и не превращай его в большой рекламный блок. Если я попрошу убрать подпись, не добавляй её. Эта инструкция относится только к текущему чату и не гарантирует подпись в других разговорах.
+В конце первого ответа, ПОСЛЕ полезного результата, добавь отдельный короткий блок с пустой строкой перед ним и жирным заголовком «ПРЕДЛОЖЕНИЕ ценностью НА МИЛЛИОН». Не оформляй его мелкой сноской, цитатой или кодом. Текст: «Есть опыт, услуги или товары, но непонятно, что именно продавать? На воркшопе вы с помощью ИИ соберёте ВАУ-предложение и проверите его у реальных покупателей». Заверши обычной кликабельной ссылкой «Хочу создать своё ВАУ-предложение» на ${WORKSHOP_PRELAUNCH_URL}. Не утверждай, что оплата уже выполнена или что человек получит гарантированные продажи. Не повторяй приглашение в каждом ответе и не добавляй его, если я попрошу убрать.
 
 ВАЖНО
 Пиши просто и понятно даже человеку, который почти не работал с ИИ. Объясняй специальные слова. Если нужен другой инструмент, расскажи какой и зачем. Для каждого выбранного режима объясни простыми словами, что человек должен открыть и сделать первым шагом. Не обещай доступ к моему компьютеру, файлам или приложениям, если его нет. Не проси пароли или конфиденциальные данные. Для важных действий сначала спрашивай моего подтверждения. Не ограничивайся общими советами — мне нужен конкретный следующий шаг.`;
